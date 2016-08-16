@@ -7,6 +7,7 @@ Shortcut | Meaning
 Space | add token after focus
 Shift Space | insert token before focus
 Tab | fold focused token
+Shift Tab | unfold expression with only 1 token
 Enter | add token after focus
 Shift Enter | insert token before focus
 Backspace | remove focused token if empty

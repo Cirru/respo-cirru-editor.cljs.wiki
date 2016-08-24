@@ -36,3 +36,4 @@ Command b | duplicate focused expression
 Command c | copy focused expression
 Command x | cut focused expression
 Command v | paste to focused expression
+Command Shift f | fold/unfold focused expression

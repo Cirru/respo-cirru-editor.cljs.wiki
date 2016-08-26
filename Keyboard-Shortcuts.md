@@ -25,8 +25,8 @@ Tab | fold focused expression
 Shift Tab | unfold focused expression
 Enter | add expression after focused expression
 Shift Enter | insert expression after focused expression
-Command Enter | append token inside focused expression
-Command Shift Enter | prepend token inside focused expression
+Command Enter | prepend token inside focused expression
+Command Shift Enter | append token inside focused expression
 Backspace | remove focused expression
 Left | move to previous brother node
 Right | move to next brother node
